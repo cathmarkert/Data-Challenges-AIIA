@@ -1,0 +1,4 @@
+material,tensile_strength_Rm_MPa,yield_strength_Rp02_MPa,sheet_thickness_mm,supplier,country
+DC04,320,210,2.0,SteelCo,DE
+S355MC,480,355,3.0,EuroSteel,FR
+C45E,620,430,2.5,AlpMetall,AT
